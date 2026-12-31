@@ -1,64 +1,27 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bitcoin, Ethereum ve seçili coinlerin canlı fiyatlarını, 24 saatlik değişimini ve hacmini gösteren sade bir piyasa paneli.">
-  <title>CryptoDash — Canlı piyasa paneli</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b1220'/><path d='M8 20.5 13.2 12l4.1 6.2L20.2 14 24 20.5' fill='none' stroke='%237dd3c7' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoDash | Canlı Takip</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
-      <div>
-        <p class="eyebrow">kaan0x0 / piyasa</p>
-        <h1>CryptoDash</h1>
-      </div>
-      <div class="topbar-actions">
-        <p id="status" class="status" role="status">Veriler yükleniyor</p>
-        <button id="refreshBtn" class="refresh" type="button">Yenile</button>
-      </div>
-    </header>
+    <div class="container">
+        <header>
+            <h1>Crypto<span>Dash</span></h1>
+            <p>Piyasa verileri 15 saniyede bir otomatik güncellenir.</p>
+        </header>
+        
+        <div class="stats-grid" id="crypto-container">
+            <div class="loading">Veriler yükleniyor, lütfen bekleyin...</div>
+        </div>
 
-    <section class="summary" aria-label="Piyasa özeti">
-      <article>
-        <p>İzlenen varlık</p>
-        <strong id="assetCount">—</strong>
-      </article>
-      <article>
-        <p>Yükselen</p>
-        <strong id="upCount" class="up">—</strong>
-      </article>
-      <article>
-        <p>Düşen</p>
-        <strong id="downCount" class="down">—</strong>
-      </article>
-      <article>
-        <p>Son güncelleme</p>
-        <strong id="updatedAt">—</strong>
-      </article>
-    </section>
-
-    <div class="toolbar">
-      <label class="search">
-        <span>Ara</span>
-        <input id="searchInput" type="search" placeholder="Bitcoin, ETH, Solana…" autocomplete="off">
-      </label>
-      <p class="source">Kaynak: CoinGecko · 30 saniyede bir yenilenir</p>
+        <footer>
+            <p>API: CryptoCompare | <a href="https://github.com/kaan0x0" target="_blank">GitHub Profilim</a></p>
+        </footer>
     </div>
-
-    <div id="errorBox" class="error" hidden></div>
-    <div id="market" class="market" aria-live="polite"></div>
-
-    <footer>
-      <p>Fiyatlar bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</p>
-      <a href="https://github.com/kaan0x0/Live-Crypto-Tracker">Kaynak kod</a>
-    </footer>
-  </div>
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
